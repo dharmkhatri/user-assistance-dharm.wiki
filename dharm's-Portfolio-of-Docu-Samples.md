@@ -1,3 +1,8 @@
+# table of contents
+1. [title 1](#title-of-my-document)
+2. [My topic subtitle](#my-topic-subtitle)
+
+
 # Title of my document
 ## SUB-TITLE
 here is my documentation.
